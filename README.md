@@ -2,28 +2,34 @@
 
 # Tunngle Revival
 
-Remember picking a game, double-clicking a room and seeing who was around? This independent Windows app brings back the Tunngle room browser and chat. Explore **1,972 games** offline, meet in public rooms, or use a group code to chat with friends.
+**~~Discontinued~~ · Community edition for Windows x64**
 
-**[Download for Windows x64](https://github.com/DelsinRegge/Tunngle-Revival/releases/latest/download/Tunngle-Revival-Public-Windows-x64.zip)** · [Release notes and checksum](https://github.com/DelsinRegge/Tunngle-Revival/releases/latest) · [Directory status](https://revival-central-lan.merereed32.chatgpt.site/)
+> **Original description from version 1.5**
+>
+> Tunngle's original service closed in 2018. Tunngle Revival brings back the game room experience with a new client and an independent directory. Meet friends in a room, chat, and use a game's LAN multiplayer mode across the internet.
 
-This edition is for finding people and talking about games. It does **not** provide multiplayer connectivity, virtual LAN, a game launcher, hosting, file sharing or game downloads.
+**Public release 1.6** includes game discovery, online rooms and chat. The three screenshots below show the original 1.5 interface. Direct play, virtual LAN, hosting, sharing and game launching are absent from the public download.
 
-![The Games tab with search, genre, platform and mode filters](docs/images/Games.png)
+**[Download for Windows x64](https://github.com/DelsinRegge/Tunngle-Revival/releases/latest/download/Tunngle-Revival-Public-Windows-x64.zip)** · [Release notes and checksum](https://github.com/DelsinRegge/Tunngle-Revival/releases/latest) · [Directory status](https://revival-central-lan.merereed32.chatgpt.site/) · [Build from source](BUILDING.md)
 
-## Find your room
+![Game directory with search, game cards, filters and Join buttons in version 1.5](docs/images/game-directory.png)
+
+## Inside the client
+
+| Room chat and player list | A private group in Factorio |
+| --- | --- |
+| ![Two test players chatting in the Counter-Strike 1.6 room](docs/images/counter-strike.png) | ![Two test players in a Factorio group using the earlier Direct play feature](docs/images/factorio.png) |
+
+## Meet friends in a room
 
 1. Extract the ZIP and open **TunngleRevival.exe**. The app is unsigned and includes its Windows runtime. It requires no network driver, administrator access or port forwarding.
-2. Browse **Games** offline. Search for a title, filter by genre or platform, or select ☆ to bookmark it.
+2. Browse **1,972 games** offline in **Games**. Search for a title, filter by genre or platform, or select ☆ to bookmark it.
 3. Choose a nickname in **Settings**. Select **Go online**, then double-click a room or select **Join** on a game card.
 4. Type a message and press Enter. Click a name for direct chat. Right-click to mute someone or add a friend.
-
-![An isolated Terraria chat with two test players](docs/images/Chat.png)
 
 For a smaller group, choose **Groups → Create private group**. Reopen **Groups**, copy the code and give it to friends privately. Anyone with the code can enter. Friends paste it into **Join private group**. Joining a group changes which people and messages you see.
 
 ## Starting and closing the app
-
-![The startup screen with the built-in catalog loading](docs/images/Startup.png)
 
 Closing the window keeps chat running in the Windows notification area. Click the tray icon or open the app again to return. Select **Go offline** to disconnect, or right-click the icon and choose **Exit Tunngle Revival** to quit. You can disable closing to the tray in **Settings**.
 
@@ -39,14 +45,8 @@ The client starts offline by default. Online, it sends requests to one Central s
 
 Messages expire from the live directory after 60 seconds. They may remain on another person's screen or in a copy they made. The service has 64 concurrent session slots across all groups.
 
-<details>
-<summary>See the classic room browser</summary>
-
-![Room directory with the Shooter category selected](docs/images/Rooms.png)
-</details>
-
 ## Project
 
 [Build and run the tests](BUILDING.md) · [Windows source](src/) · [Chat service](central/) · [Game catalog](src/Games.tsv) · [Third-party notices](THIRD-PARTY.md)
 
-**~~Discontinued~~** refers to the original Tunngle service. This is an independent community project. Old accounts and passwords are neither needed nor supported.
+This is an independent community project. Original accounts do not carry over. Never enter an old Tunngle password. Tunngle branding, third-party artwork, game names, audio and fonts belong to their respective owners.

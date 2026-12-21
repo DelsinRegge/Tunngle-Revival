@@ -1,10 +1,10 @@
 ![Discontinued, crossed out — Tunngle Revival](docs/images/status.svg)
 
-# Tunngle Revival · Windows x64
+# Tunngle Revival
 
 Remember picking a game, double-clicking a room and seeing who was around? This independent Windows app brings back the Tunngle room browser and chat. Explore **1,972 games** offline, meet in public rooms, or use a group code to chat with friends.
 
-**[Download the Windows ZIP](https://github.com/DelsinRegge/Tunngle-Revival-Public/releases/latest/download/Tunngle-Revival-Public-Windows-x64.zip)** · [Release notes and checksum](https://github.com/DelsinRegge/Tunngle-Revival-Public/releases/latest) · [Directory status](https://revival-central-lan.merereed32.chatgpt.site/)
+**[Download for Windows x64](https://github.com/DelsinRegge/Tunngle-Revival/releases/latest/download/Tunngle-Revival-Public-Windows-x64.zip)** · [Release notes and checksum](https://github.com/DelsinRegge/Tunngle-Revival/releases/latest) · [Directory status](https://revival-central-lan.merereed32.chatgpt.site/)
 
 This edition is for finding people and talking about games. It does **not** provide multiplayer connectivity, virtual LAN, a game launcher, hosting, file sharing or game downloads.
 

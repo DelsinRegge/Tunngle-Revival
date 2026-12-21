@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup>
+  <DefineConstants Condition="'$(RunChecks)'=='true'">$(DefineConstants);CHECKS</DefineConstants>
+  <OutputType>WinExe</OutputType>
+  <TargetFramework>net10.0-windows</TargetFramework>
+  <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+  <UseWPF>true</UseWPF>
+  <UseWindowsForms>true</UseWindowsForms>
+  <Nullable>enable</Nullable>
+  <ImplicitUsings>enable</ImplicitUsings>
+  <AssemblyName>TunngleRevival</AssemblyName>
+  <ApplicationIcon>Media\logo.ico</ApplicationIcon><Version>1.6.0</Version>
+  <Company>Independent recreation</Company>
+  <Description>Game directory and room chat inspired by Tunngle 5.8.9</Description>
+  <DebugType>none</DebugType>
+  <PublishSingleFile>true</PublishSingleFile>
+  <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+  <SelfContained>true</SelfContained>
+  <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+ </PropertyGroup>
+ <ItemGroup>
+   <Using Remove="System.Windows.Forms" />
+   <Using Remove="System.Drawing" />
+   <Resource Include="Media\*" />
+   <EmbeddedResource Include="Games.tsv" LogicalName="Revival.Games.tsv" />
+ </ItemGroup>
+</Project>

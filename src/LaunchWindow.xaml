@@ -1,0 +1,65 @@
+<Window x:Class="Revival.LaunchWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Starting Tunngle Revival" Icon="Media/logo.ico"
+ Width="556" Height="310" WindowStyle="None" ResizeMode="NoResize" WindowStartupLocation="CenterScreen"
+ Background="#121317" FontFamily="Segoe UI" UseLayoutRounding="True" Foreground="White">
+ <Border BorderThickness="1" BorderBrush="#4E4546">
+  <Grid ClipToBounds="True" MouseLeftButtonDown="MoveWindow">
+   <Grid.Background>
+    <LinearGradientBrush StartPoint="0,0" EndPoint="1,0.7">
+     <GradientStop Color="#242529" Offset="0"/><GradientStop Color="#141518" Offset="0.57"/><GradientStop Color="#171114" Offset="1"/>
+    </LinearGradientBrush>
+   </Grid.Background>
+   <Rectangle>
+    <Rectangle.Fill>
+     <RadialGradientBrush Center=".69,.39" GradientOrigin=".69,.39" RadiusX=".62" RadiusY=".61">
+      <GradientStop Color="#613E1115"/><GradientStop Color="#002F1218" Offset="1"/>
+     </RadialGradientBrush>
+    </Rectangle.Fill>
+   </Rectangle>
+   <Canvas x:Name="Stripes" IsHitTestVisible="False" ClipToBounds="True"/>
+   <Rectangle Height="2" VerticalAlignment="Top">
+    <Rectangle.Fill><LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+     <GradientStop Color="#6C1415"/><GradientStop Color="#FD362B" Offset=".42"/><GradientStop Color="#BB1415" Offset=".8"/><GradientStop Color="#501313" Offset="1"/>
+    </LinearGradientBrush></Rectangle.Fill>
+   </Rectangle>
+   <TextBlock Margin="22,16,0,0" VerticalAlignment="Top" FontSize="11" Foreground="#A8ABB0" FontWeight="SemiBold" Text="PUBLIC EDITION    /    1.6"/>
+   <Button Width="32" Height="29" FontSize="19" Margin="0,7,9,0" FontWeight="Light" Foreground="#BEB6B6" Background="Transparent"
+     HorizontalAlignment="Right" VerticalAlignment="Top" Click="CancelLaunch" ToolTip="Cancel startup" AutomationProperties.Name="Cancel startup" Content="×"/>
+   <StackPanel Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,0,2,38" IsHitTestVisible="False">
+    <Image Source="Media/logo.ico" Width="82" Height="82" RenderOptions.BitmapScalingMode="HighQuality"/>
+    <StackPanel Margin="19,0,0,0" VerticalAlignment="Center">
+     <TextBlock Text="Tunngle" FontFamily="./Media/#Tele-Marines" FontSize="40" Foreground="White"/>
+     <StackPanel Orientation="Horizontal" Margin="3,9,0,0">
+      <TextBlock FontSize="15" Text="R E V I V A L" FontWeight="Bold" Foreground="#FF5144"/>
+      <Border Height="12" Width="1" Background="#65575A" Margin="15,3,15,0"/>
+      <TextBlock Text="GAME ROOMS &amp; CHAT" FontSize="11" Foreground="#DDD8D9" FontWeight="SemiBold" VerticalAlignment="Center" Margin="0,3,0,0"/>
+     </StackPanel>
+    </StackPanel>
+   </StackPanel>
+   <StackPanel VerticalAlignment="Bottom" Margin="34,0,34,31">
+    <StackPanel Orientation="Horizontal" Margin="0,0,0,14">
+     <Grid Height="18" Width="18" VerticalAlignment="Center">
+      <Ellipse Stroke="#544142" StrokeThickness="2"/>
+      <Path Stroke="#FF4B40" StrokeThickness="2.2" StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+        Data="M 9,1 A 8,8 0 0 1 17,9">
+       <Path.RenderTransform><RotateTransform x:Name="Spinner" CenterX="9" CenterY="9"/></Path.RenderTransform>
+      </Path>
+     </Grid>
+     <TextBlock x:Name="Phase" Foreground="#E1DEDF" FontSize="14" Margin="12,0,0,0" VerticalAlignment="Center"
+       Text="Starting Tunngle Revival…" AutomationProperties.LiveSetting="Polite"/>
+    </StackPanel>
+    <Grid Height="4" Background="#393439" ClipToBounds="True">
+     <Rectangle Width="199" HorizontalAlignment="Left">
+      <Rectangle.Fill>
+       <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+        <GradientStop Color="#00D3120D"/><GradientStop Color="#DD1E16" Offset=".45"/>
+        <GradientStop Color="#FF6454" Offset=".78"/><GradientStop Color="#00F42825" Offset="1"/>
+       </LinearGradientBrush>
+      </Rectangle.Fill>
+      <Rectangle.RenderTransform><TranslateTransform x:Name="Shimmer" X="-190"/></Rectangle.RenderTransform>
+     </Rectangle>
+    </Grid>
+   </StackPanel>
+  </Grid>
+ </Border>
+</Window>

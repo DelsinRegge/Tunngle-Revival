@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 198" width="1200" height="198" role="img" aria-label="Discontinued, crossed out. Tunngle Revival.">
+ <title>Discontinued — crossed out</title>
+ <defs>
+  <linearGradient id="bg" x2="1" y2=".35"><stop stop-color="#141518"/><stop offset=".55" stop-color="#201416"/><stop offset="1" stop-color="#490d14"/></linearGradient>
+  <pattern id="lines" width="23" height="23" patternUnits="userSpaceOnUse" patternTransform="rotate(39)"><rect width="10" height="23" fill="#e0372b" opacity=".14"/></pattern>
+  <linearGradient id="red"><stop stop-color="#aa1615"/><stop offset=".48" stop-color="#ff5143"/><stop offset="1" stop-color="#d51014"/></linearGradient>
+ </defs>
+ <rect width="1200" height="198" rx="10" fill="url(#bg)"/>
+ <path d="M 952 0 H1200 V198 H790 Z" fill="url(#lines)"/>
+ <path d="M 0 0 H279 L117 198 H0 Z" fill="url(#lines)"/>
+ <g text-anchor="middle" font-family="Segoe UI,Arial,Helvetica,sans-serif">
+  <text x="600" y="117" font-weight="900" font-size="92" letter-spacing="8" fill="#fff" textLength="975" lengthAdjust="spacingAndGlyphs">DISCONTINUED</text>
+  <path d="M51 90 L1149 77" stroke="#1b080d" stroke-width="17"/>
+  <path d="M51 88 L1149 75" stroke="url(#red)" stroke-width="11"/>
+  <text x="600" y="169" font-size="22" letter-spacing="6" font-weight="700" fill="#ff8177">TUNNGLE REVIVAL</text>
+ </g>
+</svg>
